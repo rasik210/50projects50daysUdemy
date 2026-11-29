@@ -6,13 +6,13 @@ body{
   position: relative;
   font-family: 'Roboto', sans-serif;
   background-color:antiquewhite;
+  overflow-x: hidden;
 }
 
 span {
   position: inherit;
   width: 300px;
   height:200px;
-  left: 38%;
   color: white;
   background-color: blue;
   font-size: xx-large;
@@ -22,4 +22,13 @@ span {
   line-height: 200px;
   margin-bottom: 10px;
   border-radius: 20px;
+  transition: left 0.5s;
+}
+
+.spanodd {
+  left: 200%;
+}
+
+.spaneven {
+  left: -100%;
 }
