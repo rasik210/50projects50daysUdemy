@@ -22,7 +22,7 @@ window.addEventListener('scroll',function (){
         if (currentScrollY < lastScrollY) {
             //scroll up
             if (window.innerHeight - rectContent.top < 150){
-                if(index % 2 == 0)
+                if(index % 2 === 0)
                     content.style.left = '-100%';
                 else
                     content.style.left = '200%';
