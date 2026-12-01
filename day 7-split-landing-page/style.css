@@ -10,6 +10,7 @@ div{
   vertical-align:top;
   width: 50%;
   height: 100%;
+  background-size:cover;
 }
 
 h1{
@@ -32,10 +33,8 @@ input{
 
 .divleft{
   background-image: url('assets/ps.jpg');
-  background-size: contain;
 }
 
 .divright{
   background-image: url('assets/xbox.jpg');
-  background-size: contain;
 }
