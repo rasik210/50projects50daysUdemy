@@ -4,15 +4,6 @@ html, body{
   padding: 0;
 }
 
-div{
-  position: relative;
-  display: inline-block;
-  vertical-align:top;
-  width: 50%;
-  height: 100%;
-  background-size:cover;
-}
-
 h1{
   color:white;
   font-size:60px;
@@ -26,9 +17,28 @@ input{
   position: relative;
   top:45%;
   left:45%;
-  border:2px solid white;
+  border:3px solid white;
   width:150px;
   height:60px;
+  color: white;
+  font-weight: bold;
+}
+
+.inputleft{
+  background-color: rgb(0 0 255 / 10%);
+}
+
+.inputright{
+  background-color: rgb(0 0 0 / 10%);
+}
+
+.divsection{
+  position: relative;
+  display: inline-block;
+  vertical-align:top;
+  width: 50%;
+  height: 100%;
+  background-size:cover;
 }
 
 .divleft{
@@ -37,4 +47,18 @@ input{
 
 .divright{
   background-image: url('assets/xbox.jpg');
+}
+
+.divfilmleft{
+  background-color: rgb(0 0 255 / 40%);
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+}
+
+.divfilmright{
+  background-color: rgb(0 0 0 / 60%);
+  display: inline-block;
+  width: 100%;
+  height: 100%;
 }
