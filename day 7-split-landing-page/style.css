@@ -1,64 +1,78 @@
 html, body{
+  position: relative;
   height: 100%;
   margin: 0;
   padding: 0;
+  overflow: hidden;
+  font-family: Roboto, sans-serif;
 }
 
 h1{
+  position:inherit;
   color:white;
   font-size:60px;
   font-weight: bold;
-  position:absolute;
-  top:25%;
-  left:25%;
+  overflow: hidden;
+  white-space: nowrap; 
 }
 
 input{
-  position: relative;
-  top:45%;
-  left:45%;
-  border:3px solid white;
-  width:150px;
-  height:60px;
+  position: inherit;
+  border: 3px solid white;
+  width: 220px;
+  height: 70px;
   color: white;
   font-weight: bold;
+  left: 90px;
 }
 
-.inputleft{
-  background-color: rgb(0 0 255 / 10%);
+.input-left{
+  background-color: rgb(87 84 236 / 5%);
 }
 
-.inputright{
+.input-right{
   background-color: rgb(0 0 0 / 10%);
 }
 
-.divsection{
-  position: relative;
+.div-section{
+  position: inherit;
   display: inline-block;
-  vertical-align:top;
   width: 50%;
   height: 100%;
+  overflow: inherit;
+  vertical-align:top;
   background-size:cover;
+  transition: width 1s;
 }
 
-.divleft{
+.div-left-section{
   background-image: url('assets/ps.jpg');
 }
 
-.divright{
+.div-right-section{
   background-image: url('assets/xbox.jpg');
 }
 
-.divfilmleft{
-  background-color: rgb(0 0 255 / 40%);
+.div-film{
+  position:inherit;
   display: inline-block;
   width: 100%;
   height: 100%;
+  overflow: inherit;
 }
 
-.divfilmright{
-  background-color: rgb(0 0 0 / 60%);
-  display: inline-block;
-  width: 100%;
-  height: 100%;
+.div-film-left{
+  background-color: rgb(87 84 236 / 70%);
+}
+
+.div-film-right{
+  background-color: rgb(43 43 43 / 80%);
+}
+
+.div-content{
+  position: inherit;
+  left: 25%;
+  top: 20%;
+  overflow: inherit;
+  transition: left 1s;
 }
