@@ -6,12 +6,18 @@ window.addEventListener('load', function (){
     var divContentLeft = document.getElementById('div-content-left');
     var divContentRight = document.getElementById('div-content-right');
 
-    //left div resizing
+    //left div expanding
     divLeft.addEventListener('mouseenter', function (){
-        divLeft.style.width = '73%';
-        divRight.style.width = '27%';
-        divContentLeft.style.left = '35%';
-        divContentRight.style.left = '8%';
+        divLeft.style.width = '74%';
+        divRight.style.width = '26%';
+        divContentLeft.style.left = '30%';
+        if(window.innerHeight > 600){
+            //larger screen
+            divContentRight.style.left = '6%';
+        }
+        else{
+            divContentRight.style.left = '-11%';
+        }
     })
 
     divLeft.addEventListener('mouseleave', function (){
@@ -21,12 +27,18 @@ window.addEventListener('load', function (){
         divContentRight.style.left = '25%';
     })
 
-    //right div resizing
+    //right div expanding
     divRight.addEventListener('mouseenter', function (){
-        divRight.style.width = '70%';
-        divLeft.style.width = '30%';
-        divContentRight.style.left = '35%';
-        divContentLeft.style.left = '10%';
+        divRight.style.width = '74%';
+        divLeft.style.width = '26%';
+        divContentRight.style.left = '30%';
+        if(window.innerHeight > 600){
+            //larger screen
+            divContentLeft.style.left = '8%';
+        }
+        else{
+            divContentLeft.style.left = '-5%';
+        }
     })
 
     divRight.addEventListener('mouseleave', function (){
@@ -36,7 +48,7 @@ window.addEventListener('load', function (){
         divContentRight.style.left = '25%';
     })
 
-    //button hover animation
+    //left button hover animation
     btnLeft.addEventListener('mouseenter', function (){
         btnLeft.style.backgroundColor = 'rgb(0 0 255 / 40%)';
         btnLeft.style.border = '0';
@@ -47,6 +59,7 @@ window.addEventListener('load', function (){
         btnLeft.style.border = '3px solid white';
     })
 
+    //right button hover animation
     btnRight.addEventListener('mouseenter', function (){
         btnRight.style.backgroundColor = 'rgb(0 255 0 / 40%)';
         btnRight.style.border = '0';
