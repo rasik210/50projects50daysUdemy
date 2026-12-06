@@ -1,10 +1,16 @@
+var btnLeft; 
+var btnRight;
 window.addEventListener('load', function (){
-    var btnLeft = document.getElementsByClassName('input-left')[0];
-    var btnRight = document.getElementsByClassName('input-right')[0];
     var divLeft = document.getElementsByClassName('div-left-section')[0];
     var divRight = document.getElementsByClassName('div-right-section')[0];
     var divContentLeft = document.getElementById('div-content-left');
     var divContentRight = document.getElementById('div-content-right');
+
+    //viewport's responsive layout setup
+    btnLeft = document.getElementsByClassName('input-left')[0];
+    btnRight = document.getElementsByClassName('input-right')[0];
+    setupResponsiveLayout();
+    window.addEventListener('resize', setupResponsiveLayout)
 
     //left div expanding
     divLeft.addEventListener('mouseenter', function (){
@@ -12,7 +18,7 @@ window.addEventListener('load', function (){
         divRight.style.width = '26%';
         divContentLeft.style.left = '30%';
         if(window.innerHeight > 600){
-            //larger screen
+            //larger viewport
             divContentRight.style.left = '6%';
         }
         else{
@@ -33,7 +39,7 @@ window.addEventListener('load', function (){
         divLeft.style.width = '26%';
         divContentRight.style.left = '30%';
         if(window.innerHeight > 600){
-            //larger screen
+            //larger viewport
             divContentLeft.style.left = '8%';
         }
         else{
@@ -70,3 +76,14 @@ window.addEventListener('load', function (){
         btnRight.style.border = '3px solid white';
     })
 })
+
+function setupResponsiveLayout(){
+    if(window.innerHeight > 600){
+        btnLeft.style.top = 'unset';
+        btnRight.style.top = 'unset';
+    }
+    else{
+        btnLeft.style.top = '-50px';
+        btnRight.style.top = '-50px';
+    }
+}
