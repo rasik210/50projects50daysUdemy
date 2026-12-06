@@ -6,6 +6,7 @@ export default defineConfig({
         browser: {
             enabled: true,
             provider: playwright(),
+            baseURL: 'http://localhost:5173',
             instances: [
                 {
                     browser: 'chromium',
@@ -15,7 +16,13 @@ export default defineConfig({
                     },
                     headless: false
                 }
-            ]
+            ],
+            commands: {
+                openLandingPage: async (context) => {
+                    const page = await context.context.newPage();
+                    await page.goto('http://localhost:5173');
+                }
+            }
         }
     }
 });
