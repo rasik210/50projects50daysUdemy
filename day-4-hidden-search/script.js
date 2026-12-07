@@ -1,8 +1,10 @@
-function btnClick(){
-    var searchInput = document.getElementById('search');
-    searchInput.placeholder = "Search..."
-    searchInput.style.backgroundImage = "none";
-    searchInput.style.left = "35%";
-    searchInput.style.width = "200px";
-    searchInput.style.cursor = "text";
-}
+window.addEventListener('load', function(){
+    var input = document.getElementsByTagName('input')[0];
+    input.addEventListener('click', function(){
+        input.placeholder = "Search..."
+        input.style.backgroundImage = "none";
+        input.style.left = "35%";
+        input.style.width = "200px";
+        input.style.cursor = "text";
+    })
+})
