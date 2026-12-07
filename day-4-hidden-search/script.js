@@ -3,7 +3,7 @@ window.addEventListener('load', function(){
     input.addEventListener('click', function(){
         input.placeholder = "Search..."
         input.style.backgroundImage = "none";
-        input.style.left = "35%";
+        input.style.left = "39%";
         input.style.width = "200px";
         input.style.cursor = "text";
     })
