@@ -13,8 +13,5 @@ body{
   background-image: url('./assets/search.jfif');
   background-repeat: no-repeat;
   background-position: right center;
-  transition-duration: 500ms;
-  transition-property: width, left;
-  transition-timing-function:ease;
-  transition-delay: 0ms;
+  transition: left 500ms, width 500ms;
 }
