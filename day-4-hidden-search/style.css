@@ -2,7 +2,7 @@ body{
   background-image: linear-gradient(90deg, #7d5fff, #7158e2);
 }  
 
-#search{
+input{
   cursor:pointer;
   position: absolute; 
   left:42%; 
