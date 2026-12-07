@@ -13,5 +13,6 @@ input{
   background-image: url('./assets/search.jfif');
   background-repeat: no-repeat;
   background-position: right center;
+  background-origin: content-box;
   transition: left 500ms, width 500ms;
 }
