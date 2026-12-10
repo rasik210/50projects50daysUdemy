@@ -5,7 +5,11 @@ export default [
     {
         languageOptions: {
             globals: globals.browser
-        }
+        },
+        rules: {
+            semi: ["error", "always"]
+        },
     },
+    
     js.configs.recommended
 ];

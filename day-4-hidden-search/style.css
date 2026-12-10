@@ -1,18 +1,39 @@
 body{
+  position: relative;
+  height: 100vh;
   background-image: linear-gradient(90deg, #7d5fff, #7158e2);
 }  
 
 input{
-  cursor:pointer;
-  position: absolute; 
-  left:42%; 
+  position: inherit; 
   top:43%;
-  height: 50px; 
-  width: 50px;
+  border: 0;
+  left:42%; 
+}
+
+input:focus {
+    outline: none;
+}
+
+.input-text{
+  width: 0;
+  height: 46px; 
   font-size: medium;
-  background-image: url('./assets/search.jfif');
+  padding: 0;
   background-repeat: no-repeat;
   background-position: right center;
   background-origin: content-box;
-  transition: left 500ms, width 500ms;
+  transition: left 700ms, width 700ms;
+}
+
+.input-button {
+  position: absolute; 
+  width: 50px;
+  height: 44px;
+  caret-color: transparent;
+  background-image: url("assets/search.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  cursor:pointer;
+  transition: left 700ms;
 }
