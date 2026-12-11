@@ -2,3 +2,19 @@ small{
   font-style: italic;
   color:#555;
 }
+
+img{
+  width: 100%;
+}
+
+div{
+  display: inline-block;
+}
+
+.div-central-section{
+  width: 80%;
+}
+
+.div-side-section{
+  width: 10%;
+}
