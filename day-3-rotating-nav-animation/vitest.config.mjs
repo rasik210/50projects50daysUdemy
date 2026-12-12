@@ -21,6 +21,7 @@ export default defineConfig({
                 openLandingPage: async (context) => {
                     const page = await context.context.newPage();
                     await page.goto('http://localhost:5173');
+                    return await page.locator('div').count();
                 }
             }
         }
