@@ -9,7 +9,11 @@ small{
 }
 
 img{
-  width: 100%;
+  position: relative;
+  top: 25%;
+  left: 25%;
+  width: 35%;
+  cursor: pointer;
 }
 
 div{
