@@ -1,5 +1,6 @@
 body{
   font-family: Lato, sans-serif;
+  margin: 0;
 }
 
 small{
@@ -13,6 +14,7 @@ img{
 
 div{
   display: inline-block;
+  vertical-align: top;
 }
 
 h1{
@@ -32,4 +34,11 @@ p{
 
 .div-side-section{
   width: 20%;
+}
+
+.div-menu{
+  width: 100px;
+  height: 100px;
+  background-color: #ff7979;
+  border-bottom-right-radius: 100px;
 }
