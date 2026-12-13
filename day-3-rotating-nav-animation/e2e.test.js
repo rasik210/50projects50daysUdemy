@@ -1,7 +1,6 @@
 import { expect, test } from 'vitest';
-import { commands } from 'vitest/browser';
 
 test('landing page has three divs', async () => {
-    const divCount = await commands.openLandingPage();
+    const divCount = document.querySelectorAll('div').length;
     expect(divCount).toBe(3);
 });
