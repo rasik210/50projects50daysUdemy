@@ -9,11 +9,7 @@ small{
 }
 
 img{
-  position: relative;
-  top: 25%;
-  left: 25%;
-  width: 35%;
-  cursor: pointer;
+  width: 100%;
 }
 
 div{
@@ -45,4 +41,12 @@ p{
   height: 100px;
   background-color: #ff7979;
   border-bottom-right-radius: 100px;
+}
+
+.img-menu{
+  position: relative;
+  top: 25%;
+  left: 25%;
+  width: 35%;
+  cursor: pointer;
 }
