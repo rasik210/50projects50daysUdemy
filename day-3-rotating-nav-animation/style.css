@@ -1,6 +1,8 @@
 body{
   font-family: Lato, sans-serif;
   margin: 0;
+  background-color: #333;
+  overflow-x: hidden;
 }
 
 small{
@@ -13,8 +15,8 @@ img{
 }
 
 div{
-  display: inline-block;
   vertical-align: top;
+  background-color: white;
 }
 
 h1{
@@ -28,25 +30,38 @@ p{
   line-height: 1.5;
 }
 
+#main-div{
+  transform-origin: 0 0;
+  transition: transform 1s;
+}
+
+.div-section{
+  display: inline-block;
+}
+
 .div-central-section{
   width: 60%;
 }
 
 .div-side-section{
   width: 20%;
+  height: 200px;
 }
 
 .div-menu{
+  position: fixed;
   width: 100px;
   height: 100px;
   background-color: #ff7979;
   border-bottom-right-radius: 100px;
+  z-index: 10;
 }
 
 .img-menu{
-  position: relative;
-  top: 25%;
-  left: 25%;
-  width: 35%;
+  position: fixed;
+  top: 30px;
+  left: 25px;
+  width: 30px;
   cursor: pointer;
+  z-index: 15;
 }
