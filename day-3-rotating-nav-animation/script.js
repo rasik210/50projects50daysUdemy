@@ -5,7 +5,7 @@ window.addEventListener('load',function(){
     imgMenu.addEventListener('click', function(){
         // tilt the page
         imgMenu.style.transform = "translateX(40px) translateY(-60px) rotate(-75deg)";
-        imgClose.style.transform = "translateX(50px) translateY(-10px) rotate(0deg)";
+        imgClose.style.transform = "translateX(50px) translateY(-20px) rotate(0deg)";
         containerDiv.style.transform = "rotate(-17deg)";
     });
     imgClose.addEventListener('click', function(){
